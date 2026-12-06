@@ -150,3 +150,10 @@ nav a:hover,.whatsapp-link,.contact-details .whatsapp-link,.concept-note a{color
 
 /* Keep the homepage focused; the full construction journal opens on demand. */
 .journey-modal{max-width:1100px}.journey-modal>.modal-body{padding:45px}.journey-modal .journey-heading{margin-top:28px}.journey-modal .stage-grid{margin-top:25px}.journey-modal .stage-card h3{font-size:15px}.journey-back{display:inline-flex;align-items:center;gap:5px;margin-top:20px;padding:0 0 6px;border-bottom:1px solid #a5b295;font-size:12px;font-weight:600;color:#344629}.built-feature-photo{cursor:pointer}.built-feature-photo>img{transition:transform .5s}.built-feature-photo:hover>img{transform:scale(1.025)}@media(max-width:650px){.journey-modal>.modal-body{padding:45px 20px 25px}.journey-modal .stage-card h3{font-size:13px}.built-feature-photo>span{font-size:9px;letter-spacing:.7px;gap:15px}}
+
+/* Quiet self-playing hero; no slide counter. */
+.hero-content{animation:hero-panel-in .85s cubic-bezier(.2,.7,.3,1) both}
+.hero>img{animation:hero-photo-in 1.2s ease-out both}
+@keyframes hero-panel-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes hero-photo-in{from{opacity:.7;transform:scale(1.025)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.hero-content,.hero>img{animation:none!important}}
