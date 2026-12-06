@@ -28,3 +28,25 @@ footer{background:#fff}
 .modal{background:#fff}
 
 .official-logo{width:260px;height:auto;display:block;max-width:100%}.footer-main .official-logo{width:235px}.contact-details{font-style:normal;display:flex;flex-direction:column;gap:13px;margin-top:25px;font-size:13px;line-height:1.7}.contact-details>a:first-child{font-size:20px;font-weight:600}.contact-details span{color:#637153}.whatsapp-link{display:flex;align-items:center;gap:8px;font-weight:600;text-decoration:underline;text-underline-offset:5px}.concept-note a{text-decoration:underline;color:#526f00}@media(max-width:650px){.official-logo{width:205px}.footer-main .official-logo{width:200px}.contact-details{font-size:12px}.topbar-inner>span{font-size:9px}}
+
+/* Contrast pass: lemon is a surface/accent, not small text on white. */
+:root{--muted:#535d50;--text-on-lemon:#17200f;--readable-green:#456000}
+.topbar button,.orange-button,.tabs button.selected,.project>div span{color:var(--text-on-lemon);font-weight:800;text-shadow:none}
+.orange-button{font-size:12px;letter-spacing:.6px}
+.orange-button:hover{background:#b3dc23;color:var(--text-on-lemon)}
+.tabs button.selected>span{font-weight:800}
+.tabs button.selected svg{color:var(--text-on-lemon);stroke-width:1.8;opacity:1}
+.statement strong,.work strong,.process strong,.section-title strong,.modal h2 strong,.contact h2 strong,.project small,.process-grid>div>span,nav a:hover,.concept-note a{color:var(--readable-green)}
+.overline,.contact .overline,.concept-note,.footer-bottom,.contact p,.contact-details span{color:#535d50}
+.overline{font-weight:700}
+.hero-shade{background:linear-gradient(90deg,rgba(12,20,10,.93) 0%,rgba(12,20,10,.82) 42%,rgba(12,20,10,.35) 75%,rgba(12,20,10,.18) 100%)}
+.hero h1,.hero .eyebrow,.hero-content p{color:#fff;text-shadow:0 2px 8px #0008}
+.hero h1 strong{color:#c8ef4c}
+.services-caption{text-shadow:0 2px 8px #000}
+.service-photo:after{background:linear-gradient(transparent 25%,#111d10b3)}
+.service-card-image>span{background:#17200fe6;color:#fff;font-weight:700}
+.slide-count{color:#fff}
+.slide-arrow{background:#17200fd9}
+.nav-contact{color:#34412d}
+a:focus-visible,button:focus-visible{outline:3px solid #456000;outline-offset:4px}
+@media(max-width:650px){.orange-button{font-size:10px}.topbar button{font-size:9px}.tabs button>span{font-size:10px}.overline{font-size:9px}.trust-strip p{font-size:10px}.service-cards h3{font-size:11px}.concept-note{font-size:11px}.hero-shade{background:linear-gradient(90deg,#0c140aeb,#0c140ab8 60%,#0c140a66)}}
