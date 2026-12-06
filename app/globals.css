@@ -175,3 +175,6 @@ nav a:hover,.whatsapp-link,.contact-details .whatsapp-link,.concept-note a{color
 .floating-whatsapp{position:fixed;right:26px;bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:80;display:flex;align-items:center;gap:11px;padding:15px 20px;background:#245d36;color:#fff;border:1px solid #ffffff80;border-radius:50px;box-shadow:0 5px 22px #182d2033;font-size:13px;font-weight:600;transition:background .2s,transform .2s}
 .floating-whatsapp svg{width:27px;height:27px;flex-shrink:0}.floating-whatsapp:hover{background:#1b4b2a;transform:translateY(-3px)}.floating-whatsapp:focus-visible{outline:3px solid #a4d000;outline-offset:4px}
 @media(max-width:650px){.floating-whatsapp{right:18px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:58px;height:58px;padding:15px;justify-content:center}.floating-whatsapp span{display:none}.floating-whatsapp svg{width:28px;height:28px}}
+
+/* Smaller, quieter floating contact control. */
+.floating-whatsapp{gap:8px;padding:11px 15px;font-size:11px;right:22px;bottom:calc(20px + env(safe-area-inset-bottom,0px))}.floating-whatsapp svg{width:22px;height:22px}@media(max-width:650px){.floating-whatsapp{width:46px;height:46px;padding:11px;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px))}.floating-whatsapp svg{width:24px;height:24px}}
