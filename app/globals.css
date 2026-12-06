@@ -89,3 +89,33 @@ header,footer{background:#f8f7f2}
 .footer-bottom{border-color:#daddd0}
 a:focus-visible,button:focus-visible{outline-color:#667c45}
 @media(max-width:650px){.hero-shade{background:linear-gradient(90deg,#22251cde,#22251cb0 60%,#22251c66)}}
+
+/* Readability correction: explicit foregrounds for every surface. */
+:root{--navy:#293127;--muted:#4e5749;--text-on-lemon:#25301e;--readable-green:#344629}
+body,header,footer,.about,.work,.services,.process,.statement,.contact,.modal{color:#293127}
+h2,h3,.section-title strong,.statement strong,.work strong,.process strong,.contact h2 strong,.modal h2 strong{color:#293127}
+strong{color:inherit}
+.overline,.contact .overline,.concept-note,.footer-bottom,.footer-main p,.contact p,.contact-details span,.trust-strip p,.about-copy p,.work-top>p,.process-grid p,.modal-body>p{color:#4e5749}
+nav a,.nav-contact,.topbar,.topbar a,.footer-main a,.contact-details>a{color:#293127}
+nav a:hover,.whatsapp-link,.contact-details .whatsapp-link,.concept-note a{color:#344629}
+.topbar button,.orange-button,.orange-button:hover,.orange-button:active,.tabs button,.tabs button.selected,.tabs button.selected>span,.tabs button.selected svg,.project>div span{color:#25301e;opacity:1;text-shadow:none}
+.orange-button,.topbar button,.tabs button>span{font-weight:700}
+.hero h1,.hero h1 strong,.hero .eyebrow,.hero-content p{color:#fffdf5;text-shadow:0 2px 6px rgba(0,0,0,.45)}
+.hero h1 strong{color:#fffdf5}
+.hero-shade{background:linear-gradient(90deg,rgba(22,28,19,.94),rgba(22,28,19,.83) 46%,rgba(22,28,19,.4) 78%,rgba(22,28,19,.23))}
+.hero .orange-button{color:#25301e;text-shadow:none}
+.project small,.process-grid>div>span{color:#344629}
+.services-caption,.services-caption span,.services-caption svg{color:#fffdf5;text-shadow:0 2px 6px #0009}
+.service-photo:after{background:linear-gradient(#17201033,#172010d9)}
+.service-card-image>span{background:#293127;color:#fffdf5}
+.slide-count,.slide-count b,.slide-arrow{color:#fffdf5}
+.modal label,.modal input,.modal textarea,.modal select{color:#293127}
+.modal input::placeholder,.modal textarea::placeholder{color:#65705e;opacity:1}
+.modal .concept-note,.concept-note{font-size:12px;line-height:1.75}
+.overline{font-size:11px;letter-spacing:1.4px}
+.project small{font-size:11px;font-weight:600}
+.service-cards h3{font-size:12px;font-weight:700}
+.footer-bottom{font-size:11px}
+.trust-strip p{font-size:12px}
+.tabs button>span{font-size:13px}
+@media(max-width:650px){.overline{font-size:10px}.tabs button>span{font-size:11px}.footer-bottom{font-size:10px}.trust-strip p{font-size:11px;max-width:105px}.topbar-inner{font-size:10px}.topbar button{font-size:10px}.hero-shade{background:linear-gradient(90deg,rgba(22,28,19,.94),rgba(22,28,19,.83) 65%,rgba(22,28,19,.55))}}
