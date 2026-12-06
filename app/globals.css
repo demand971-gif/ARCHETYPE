@@ -50,3 +50,42 @@ footer{background:#fff}
 .nav-contact{color:#34412d}
 a:focus-visible,button:focus-visible{outline:3px solid #456000;outline-offset:4px}
 @media(max-width:650px){.orange-button{font-size:10px}.topbar button{font-size:9px}.tabs button>span{font-size:10px}.overline{font-size:9px}.trust-strip p{font-size:10px}.service-cards h3{font-size:11px}.concept-note{font-size:11px}.hero-shade{background:linear-gradient(90deg,#0c140aeb,#0c140ab8 60%,#0c140a66)}}
+
+/* Warm, welcoming palette: restrained brand accents and comfortable contrast. */
+:root{--paper:#f8f7f2;--navy:#30382f;--muted:#62685d;--orange:#d3dfa9;--text-on-lemon:#303c24;--readable-green:#52633c}
+body{background:var(--paper);color:var(--navy)}
+header,footer{background:#f8f7f2}
+.topbar{background:#eaece1;color:#404b36}
+.topbar button{background:#dde6c2;color:#303c24;font-weight:700}
+.hero{background:#a7b879}
+.hero-shade{background:linear-gradient(90deg,rgba(34,37,28,.86),rgba(34,37,28,.69) 42%,rgba(34,37,28,.27) 75%,rgba(34,37,28,.12))}
+.hero h1,.hero .eyebrow,.hero-content p{color:#faf8ef;text-shadow:0 1px 5px #0003}
+.hero h1 strong{color:#d7e5b0}
+.hero-content p{color:#e8e8dc}
+.orange-button{background:#d3dfa9;color:#303c24;font-weight:700;box-shadow:none}
+.orange-button:hover{background:#c5d497;color:#29351e}
+.trust-strip{background:#f8f7f2}
+.trust-strip svg{color:#5b674c}
+.trust-strip i,.section-title>i,.statement i,.eyebrow>span{background:#9bad73}
+.tabs button{background:#eeeee5;color:#3c4536}
+.tabs button.selected{background:#dce5c3;color:#303c24}
+.tabs button.selected>span{font-weight:700}
+.tabs button:hover:not(.selected){background:#e6e9db}
+.services{background:#f0f1e8}
+.statement{background:#e7ebdc;color:#35412e}
+.statement>img{opacity:.035}
+.statement strong,.work strong,.process strong,.section-title strong,.modal h2 strong,.contact h2 strong,.project small,.process-grid>div>span,nav a:hover,.concept-note a{color:#52633c}
+.process{background:#eeefe5}
+.contact{background:#e8eddd;color:#30382f;border-top:1px solid #dce2cf}
+.contact p,.contact-details span,.contact .overline,.overline,.concept-note,.footer-bottom{color:#62685d}
+.project>div span{background:#d3dfa9;color:#303c24}
+.slide-arrow{background:#30382fa6;color:#faf8ef}
+.modal{background:#f8f7f2}
+.modal-overlay{background:#30382fa8;backdrop-filter:blur(4px)}
+.modal input,.modal textarea,.modal select{background:#f3f3eb;border-color:#c7ceba;color:#30382f}
+.close-modal{background:#f8f7f2}
+.service-card-image>span{background:#30382fc9;color:#faf8ef}
+.contact-details .whatsapp-link{color:#52633c}
+.footer-bottom{border-color:#daddd0}
+a:focus-visible,button:focus-visible{outline-color:#667c45}
+@media(max-width:650px){.hero-shade{background:linear-gradient(90deg,#22251cde,#22251cb0 60%,#22251c66)}}
