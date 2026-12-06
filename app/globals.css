@@ -162,3 +162,4 @@ nav a:hover,.whatsapp-link,.contact-details .whatsapp-link,.concept-note a{color
 .hero>img{animation:hero-photo-sweep 6.5s cubic-bezier(.2,.55,.4,1) both;transform-origin:65% 40%;will-change:transform,opacity}
 @keyframes hero-photo-sweep{0%{opacity:.5;transform:scale(1.07) translateX(-.6%)}15%{opacity:1}100%{opacity:1;transform:scale(1) translateX(0)}}
 @media(prefers-reduced-motion:reduce){.hero>img{animation:none!important;will-change:auto}}
+.second-project{margin-top:38px}.second-project .built-feature-photo>img{aspect-ratio:4/3;object-fit:cover;min-height:400px}.second-project .concept-note{font-size:11px;margin-bottom:0}.second-project .project-facts{gap:22px}@media(max-width:650px){.second-project .built-feature-photo>img{min-height:0;aspect-ratio:4/3}.second-project .built-feature-photo>span{font-size:8px}}
